@@ -14,13 +14,13 @@
  *              |
  *       VSYS --+ -/\/\/\/\- --+
  *                   200k      |
- *                             +-- GPIO26
+ *                             +-- GPIO28
  *                             |
  *        GND --+ -/\/\/\/\- --+
  *              |    100k
  *    BAT- -----+
  */
-#define PIN_VBAT_READ          26
+#define PIN_VBAT_READ            28
 #define BATTERY_SAMPLES          8
 #define ADC_MULTIPLIER           (3.0f * 3.3f * 1000)
 
@@ -53,7 +53,7 @@ public:
 #endif
   }
 
-  const char *getManufacturerName() const override { return "RP Mini LoRa"; }
+  const char *getManufacturerName() const override { return "RP Solar"; }
 
   void reboot() override { rp2040.reboot(); }
 
